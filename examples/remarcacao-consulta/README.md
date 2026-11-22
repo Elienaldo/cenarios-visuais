@@ -1,6 +1,6 @@
 # Remarcação de consulta pelo celular
 
-Exemplo fictício usado para testar a skill no Codex. A entrega visual recebeu feedback durante o teste. A experiência proposta continua pendente de validação com uma paciente.
+Exemplo fictício usado para testar a skill. A entrega visual recebeu feedback durante o teste. A experiência proposta continua pendente de validação com uma paciente.
 
 ## Entrada do teste
 

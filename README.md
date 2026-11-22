@@ -2,20 +2,34 @@
 
 **Ilustre o fluxo, encontre lacunas e valide a experiência antes do código.**
 
-Cenários Visuais é uma skill para o Codex que ajuda profissionais de produto e engenharia a transformar um relato em uma experiência que o usuário final consegue percorrer e corrigir. Ela é usada na descoberta, quando ainda dá para repensar o fluxo sem investir na implementação.
+Cenários Visuais é uma skill que ajuda profissionais de produto e engenharia a transformar um relato em uma experiência que o usuário final consegue percorrer e corrigir. Ela é usada na descoberta, quando ainda dá para repensar o fluxo sem investir na implementação.
 
 ![Seis quadros ilustrados. No fluxo atual, a paciente é interrompida e precisa ligar para saber qual horário vale. Na proposta, ela vê o horário confirmado ao voltar, escolhe outra opção se necessário e recebe a confirmação da troca.](examples/remarcacao-consulta/storyboard.png)
 
 [Ver o caso completo da remarcação](examples/remarcacao-consulta/README.md).
 
-## Início rápido no Codex
+## Início rápido
 
-Baixe ou clone este repositório. Copie a pasta [cenarios-visuais](cenarios-visuais/) inteira para `~/.agents/skills/` para uso pessoal ou para `.agents/skills/` no projeto em que deseja usá-la. Mantenha o `SKILL.md` e o guia visual juntos. Se a skill não aparecer no seletor, reinicie o Codex. [Documentação de skills do Codex](https://learn.chatgpt.com/docs/build-skills)
+### Instalar com `npx`
 
-No Codex, digite o nome da skill e descreva o que você quer investigar:
+Com Node.js 22.20 ou superior, execute na pasta do projeto e selecione o agente no instalador.
+
+```sh
+npx skills add Elienaldo/cenarios-visuais --skill cenarios-visuais
+```
+
+A instalação vale para o projeto atual. Adicione `--global` para usar a skill em vários projetos. [Documentação da CLI `skills`](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
+
+### Instalar manualmente
+
+Baixe ou clone este repositório e instale a pasta [cenarios-visuais](cenarios-visuais/) inteira conforme as instruções do agente. Mantenha o `SKILL.md` e o guia visual juntos. Se o agente não oferecer instalação de skills, forneça os dois arquivos como contexto.
+
+### Usar a skill
+
+Peça ao agente para usar a skill e descreva o que você quer investigar.
 
 ```text
-$cenarios-visuais Quero entender por que uma paciente precisou ligar para a clínica depois de tentar remarcar uma consulta pelo celular.
+Use a skill cenarios-visuais. Quero entender por que uma paciente precisou ligar para a clínica depois de tentar remarcar uma consulta pelo celular.
 ```
 
 ## Quando usar
@@ -34,7 +48,7 @@ Dispense para um defeito reproduzível com resultado esperado claro. Por exemplo
 
 ## Exemplos
 
-- [Remarcação de consulta pelo celular](examples/remarcacao-consulta/README.md) — caso fictício testado no Codex, com o relato, a pergunta de descoberta, a comparação visual e as mudanças feitas após o primeiro teste.
+- [Remarcação de consulta pelo celular](examples/remarcacao-consulta/README.md) — caso fictício com o relato, a pergunta de descoberta, a comparação visual e as mudanças feitas após o primeiro teste.
 - [Acompanhar um pedido sem confirmação](examples/entradas.md) — exemplo de entrada curta que pede investigação antes dos quadros.
 - [Retomar o envio de um comprovante](examples/entradas.md#retomar-o-envio-de-um-comprovante) — exemplo de relato mais detalhado e do que ainda precisa ser esclarecido.
 
