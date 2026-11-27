@@ -48,3 +48,7 @@ Ao receber a resposta, retome a necessidade, o relato e as decisões já registr
 - O visual mostra quem está agindo, e a legenda permite entender a cena sem depender da imagem.
 - Atual, proposta, evidência, hipóteses e situação da validação estão claros. Os padrões de usabilidade foram aplicados nos pontos correspondentes, e a checagem para a arquitetura está registrada. A investigação da Não-Persona e a exploração de longo prazo têm um resultado ou uma pergunta em aberto.
 - O resultado é consultável pelo usuário final em linguagem comum. Entregue o visual e as perguntas de validação. Mantenha evidências, lacunas e oportunidades no material de apoio.
+
+## Produto final
+
+Ao concluir e após a confirmação do usuário da versão final, crie dentro do projeto que está usando a skill uma pasta chamada `cenarios-visuais`. Dentro dela, salve apenas o resultado final: o HTML autocontido gerado e as imagens correspondentes. Não salve rascunhos ou rodadas intermediárias nessa pasta.
