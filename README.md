@@ -49,8 +49,6 @@ Dispense para um defeito reproduzível com resultado esperado claro. Por exemplo
 ## Exemplos
 
 - [Remarcação de consulta pelo celular](examples/remarcacao-consulta/README.md) — caso fictício com o relato, a pergunta de descoberta, a comparação visual e as mudanças feitas após o primeiro teste.
-- [Acompanhar um pedido sem confirmação](examples/entradas.md) — exemplo de entrada curta que pede investigação antes dos quadros.
-- [Retomar o envio de um comprovante](examples/entradas.md#retomar-o-envio-de-um-comprovante) — exemplo de relato mais detalhado e do que ainda precisa ser esclarecido.
 - [Super consulta com filtros no Adega](examples/adega-super-consulta/README.md) — caso real com o pedido, as três rodadas de quadros e a versão final em avaliação.
 
 ## Estrutura do projeto
