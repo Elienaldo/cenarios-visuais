@@ -37,11 +37,20 @@ A skill gerou uma página com quadros ilustrados, sempre com a mesma pessoa, sua
 
 ### Rodada 3
 
-A versão final tem seis imagens. As cinco primeiras são os quadros acima, sem mudança. O quadro da fila (garrafa, dose e desejo) virou card em HTML na página e não é mais imagem. O desenho da Signatory foi atualizado.
+Versão final da página, com a research fechada. Ela tem sete quadros e usa as seis imagens desta pasta. O quadro 4 é feito com cards em HTML e não é imagem; ele aparece na captura da página inteira, no fim desta seção.
 
 ![Três cards iguais, com as palavras Garrafa, Dose e Desejo, e um quarto card apagado de outra engarrafadora.](06-quadro-t-signatory.svg)
 
 | Quadro | O que acontece |
 | --- | --- |
-| 1 a 5 | Os mesmos quadros das rodadas 1 e 2. |
-| 6 · Hipótese | "Tudo da engarrafadora Signatory Vintage" traz garrafa, dose e desejo, e deixa de fora o card de outra engarrafadora. |
+| 1 · Hoje | A lista é longa e a pesquisa só olha o nome. Imagem 1. |
+| 2 · Hoje | A garrafa está na mão e a tela não a mostra: a busca pela destilaria deixa o Estoque vazio. Imagem 2. |
+| 3 · Decidido | As três pilhas entram (garrafas, doses e desejos). O que não estava na mesa continua de fora. Imagem 3. |
+| 4 · Decidido | A foto é a do rótulo e a palavra diz o que é: Garrafa, Dose e Desejo usam o mesmo card, ordenados por engarrafadora. Cards em HTML. |
+| 5 · Regra fechada | As duas sem número são NAS, e "12 anos" conta como 12. Imagem 4. |
+| 6 · Decidido | "Doses de Springbank" só traz as doses. "Tudo da engarrafadora Signatory Vintage" traz os três tipos dessa engarrafadora. Imagens 5 e 6. |
+| 7 · Validação | Olhe a fila e diga onde ela mente: perguntas finais sobre a idade 12 e "Doses de 12". |
+
+Legenda da página: faixa contínua no tom de tijolo é o que o Adega faz hoje, faixa contínua verde é decisão fechada, e o suéter ferrugem é sempre a mesma pessoa.
+
+![Captura da página inteira da rodada 3, com os sete quadros em ordem.](pagina-completa-rodada-3.png)
