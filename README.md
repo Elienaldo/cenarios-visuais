@@ -48,8 +48,25 @@ Dispense para um defeito reproduzível com resultado esperado claro. Por exemplo
 
 ## Exemplos
 
-- [Remarcação de consulta pelo celular](examples/remarcacao-consulta/README.md) — caso fictício com o relato, a pergunta de descoberta, a comparação visual e as mudanças feitas após o primeiro teste.
-- [Super consulta com filtros no Adega](examples/adega-super-consulta/README.md) — caso real com o pedido, as três rodadas de quadros e a versão final em avaliação.
+### 1. Super consulta com filtros no Adega (caso real)
+
+O Adega é o aplicativo de coleção de whisky do Elienaldo. A feature passou pela skill antes de qualquer código, conduzida pelo Arquiteto da Fábrica Agêntica V2, em três rodadas de quadros com o Elienaldo até a versão final.
+
+**Solicitação**
+
+> Super consulta no Adega com múltiplos filtros e formas de pesquisa: por nome, por destilaria, por engarrafadora (com ordenação e filtro por engarrafadora), ABV maior que 50%, bourbons da adega e uísques NAS (sem idade declarada). ANTES de propor ou implementar qualquer coisa, pesquisar no próprio Adega as funcionalidades existentes de consulta, agrupamentos, filtros e sugestões adicionais que possam entrar nessa super consulta, além do que o humano citou. Usar a skill de cenários visuais para o humano se sentir dentro da solução projetada antes de qualquer linha de código ou protótipo, validando se é o que ele espera do Adega.
+
+**Resultado final da skill**
+
+A página final é um HTML autocontido, com as imagens embutidas: [pagina-final.html](examples/adega-super-consulta/pagina-final.html). O GitHub mostra o código do arquivo, então baixe e abra no navegador. A captura abaixo é dessa página.
+
+<a href="examples/adega-super-consulta/pagina-final.html"><img src="examples/adega-super-consulta/pagina-completa-rodada-3.png" width="420" alt="Captura da página final da super consulta, com os sete quadros em ordem."></a>
+
+[Ver o caso completo do Adega](examples/adega-super-consulta/README.md).
+
+### 2. Remarcação de consulta pelo celular (caso fictício)
+
+[Remarcação de consulta pelo celular](examples/remarcacao-consulta/README.md), com o relato, a pergunta de descoberta, a comparação visual e as mudanças feitas após o primeiro teste.
 
 ## Estrutura do projeto
 
