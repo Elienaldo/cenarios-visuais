@@ -60,7 +60,7 @@ O Adega é o aplicativo de coleção de whisky do Elienaldo. A feature passou pe
 
 A página final é um HTML autocontido, com as imagens embutidas: [pagina-final.html](examples/adega-super-consulta/pagina-final.html). O GitHub mostra o código do arquivo, então baixe e abra no navegador. A captura abaixo é dessa página.
 
-<a href="examples/adega-super-consulta/pagina-final.html"><img src="examples/adega-super-consulta/pagina-completa-rodada-3.png" width="420" alt="Captura da página final da super consulta, com os sete quadros em ordem."></a>
+<a href="examples/adega-super-consulta/pagina-final.html"><img src="examples/adega-super-consulta/pagina-completa-rodada-3.png" width="100%" alt="Captura da página final da super consulta, com os sete quadros em ordem."></a>
 
 [Ver o caso completo do Adega](examples/adega-super-consulta/README.md).
 
