@@ -1,8 +1,8 @@
 # Super consulta com filtros no Adega
 
-Caso real do aplicativo Adega, conduzido pelo Arquiteto da Fábrica Agêntica V2. A skill passou por três rodadas com o Elienaldo antes de qualquer código. A rodada 3 é a versão final dos quadros e está em avaliação.
+**Caso real** do aplicativo Adega, conduzido pelo Arquiteto da Fábrica Agêntica V2. A skill passou por três rodadas com o Elienaldo antes de qualquer código. A rodada 3 é a versão final dos quadros e está em avaliação.
 
-## Entrada do teste
+## Entrada
 
 Pedido do Elienaldo em 26/11/2026, por voz. No registro original o nome aparecia como "Dega", corrigido para Adega.
 
