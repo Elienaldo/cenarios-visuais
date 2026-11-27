@@ -51,6 +51,8 @@ Dispense para um defeito reproduzível com resultado esperado claro. Por exemplo
 - [Remarcação de consulta pelo celular](examples/remarcacao-consulta/README.md) — caso fictício com o relato, a pergunta de descoberta, a comparação visual e as mudanças feitas após o primeiro teste.
 - [Acompanhar um pedido sem confirmação](examples/entradas.md) — exemplo de entrada curta que pede investigação antes dos quadros.
 - [Retomar o envio de um comprovante](examples/entradas.md#retomar-o-envio-de-um-comprovante) — exemplo de relato mais detalhado e do que ainda precisa ser esclarecido.
+- [Adega: Super consulta, rodada 1](examples/adega-super-consulta-rodada-1/README.md) — caso real com as sete imagens da página de cenários, numeradas de 1 a 7 na ordem em que aparecem.
+- [Adega: Super consulta, solicitação e resultado](examples/adega-super-consulta-solicitacao-e-resultado/README.md) — caso real com o pedido em cima e o resultado da skill embaixo: rodada 1 com quatro quadros, rodada 2 com a frase livre "Doses de Springbank" e rodada 3 em andamento.
 
 ## Estrutura do projeto
 
