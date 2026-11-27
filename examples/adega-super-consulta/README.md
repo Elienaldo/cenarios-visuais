@@ -1,8 +1,8 @@
+# Super consulta com filtros no Adega
+
 **Caso real** do aplicativo Adega, conduzido pelo Arquiteto da Fábrica Agêntica V2. A skill passou por três rodadas com o Elienaldo antes de qualquer código. A rodada 3 é a versão final dos quadros e está em avaliação.
 
 ## Entrada
-
-Pedido do Elienaldo em 26/11/2026, por voz. No registro original o nome aparecia como "Dega", corrigido para Adega.
 
 > Super consulta no Adega com múltiplos filtros e formas de pesquisa: por nome, por destilaria, por engarrafadora (com ordenação e filtro por engarrafadora), ABV maior que 50%, bourbons da adega e uísques NAS (sem idade declarada). ANTES de propor ou implementar qualquer coisa, pesquisar no próprio Adega as funcionalidades existentes de consulta, agrupamentos, filtros e sugestões adicionais que possam entrar nessa super consulta, além do que o humano citou. Usar a skill de cenários visuais para o humano se sentir dentro da solução projetada antes de qualquer linha de código ou protótipo, validando se é o que ele espera do Adega.
 
