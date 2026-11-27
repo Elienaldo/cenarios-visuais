@@ -52,3 +52,5 @@ Ao receber a resposta, retome a necessidade, o relato e as decisões já registr
 ## Produto final
 
 Ao concluir e após a confirmação do usuário da versão final, crie dentro do projeto que está usando a skill uma pasta chamada `cenarios-visuais`. Dentro dela, salve apenas o resultado final: o HTML autocontido gerado e as imagens correspondentes. Não salve rascunhos ou rodadas intermediárias nessa pasta.
+
+Os atalhos entre quadros no HTML autocontido devem ser âncoras internas da própria página: um `id` no quadro e `href="#id"` no atalho. Nunca use links externos temporários, como os de túneis trycloudflare.
